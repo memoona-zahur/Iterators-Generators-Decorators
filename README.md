@@ -35,9 +35,8 @@ Unlike previous `cache={}` bug (one shared dict, accidental, no control),
 `lru_cache` is intentional, keyed by the actual arguments, and has a real
 eviction policy.
 
-## Bonus
+## Bonus Points
 `itertools.islice` is used to lazily slice a generator (`count_up_to(20)`),
 since generators don't support `gen[2:5]` directly (no `__getitem__`).
 
 `itertools.chain` is used to combine two lists lazily, without building a new merged list upfront.
-# Iterators-Generators-Decorators
